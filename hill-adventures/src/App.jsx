@@ -8,10 +8,9 @@ function App() {
   const [count, setCount] = useState(0)
 
   return (
-    <BrowserRouter>
-    <Routes>
-    </Routes>
-    </BrowserRouter>
+    <div>
+    <h1>Jas</h1>
+    </div>
   )
 }
 
